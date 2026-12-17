@@ -1,0 +1,16 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+
+# The study guide says its content "may not be provided to third parties":
+# keep the PDF and the verbatim sample questions out of git.
+data/raw/
+data/sample_questions.json
+
+# Downloaded Snowflake docs (theirs, regenerable from the cache) and scratch output
+data/cache/
+data/processed/
+data/interim/

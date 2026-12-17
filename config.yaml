@@ -1,0 +1,63 @@
+# snowrag configuration: every tunable lives here.
+# Paths are relative to this file. Each step adds its own section.
+# Unknown keys are rejected at startup (see snowrag/config.py), so a typo fails loudly.
+
+paths:
+  study_guide_pdf: data/raw/SnowProDataEngineerStudyGuide_092722.pdf
+  interim_dir: data/interim                # extracted PDF text, stats snapshot
+  cache_dir: data/cache                    # raw HTTP responses; re-runs read from here
+  processed_dir: data/processed            # one clean markdown file per doc page
+  domains_json: data/domains.json
+  sample_questions_json: data/sample_questions.json
+  url_map_json: data/url_map.json
+  manifest_jsonl: data/manifest.jsonl
+
+ollama:
+  host: http://localhost:11434
+  num_ctx: 4096                            # context window sent with every chat request
+  expected_max_loaded_models: 2            # what `check` expects the running server to use
+  expected_num_parallel: 1
+  server_log: null                         # null = auto-detect (Windows: %LOCALAPPDATA%\Ollama\server.log)
+
+models:
+  chat: qwen2.5:3b
+  chat_fallback: llama3.2:3b
+  embed: nomic-embed-text
+  reranker: cross-encoder/ms-marco-MiniLM-L-6-v2   # Hugging Face model, used from Step 3
+
+crawl:
+  allowed_hosts: [docs.snowflake.com]
+  robots_url: https://docs.snowflake.com/robots.txt
+  sitemap_url: https://docs.snowflake.com/en/sitemap.xml
+  user_agent: "snowrag-study-bot/0.1 (personal study project)"
+  min_delay_seconds: 2.0                   # at least this long between two requests
+  timeout_seconds: 30
+  max_retries: 3                           # on 429 / 5xx / network errors
+  backoff_seconds: 5.0                     # doubled per retry, unless the server sends Retry-After
+
+mapping:
+  candidates_per_query: 3                  # sitemap URLs kept per objective text or bullet
+  min_score: 0.5                           # share of the query's (IDF-weighted) words the URL must contain
+  exclude_path_prefixes:                   # sitemap sections that are never study material
+    - /en/release-notes/
+    - /en/migrations/
+    - /en/connectors/                      # third-party source connectors; they hijack one-word
+                                           # queries like "Tasks". Drivers live under developer-guide/
+  # Words dropped from objective text before matching URL slugs: English filler plus
+  # exam instruction verbs ("outline", "define", ...) that say nothing about the topic.
+  # "on" must be quoted: unquoted, YAML reads it as the boolean True.
+  stopwords: [a, an, the, and, or, of, to, in, into, for, "on", with, by, as, is, are, be,
+              that, this, it, its, but, not, vs, ie, from, at, how, when, what, which, each,
+              use, using, used, given, outline, define, design, build, create, implement,
+              explain, understand, analyze, differentiate, identify, increase, configure,
+              install, leverage, handle, perform, manage, compared, scenario, best, practices,
+              methods, options, available, support, required, various, types, mechanics,
+              solution, solutions, snowflake,
+              # Page-type words. "intro" is rare in URLs (high IDF), so it made
+              # 'tasks-intro' look MORE specialised than 'show-tasks' and lose ties.
+              # Measured: tasks-intro rank 11 -> 2 of 59 for the bullet "Tasks".
+              intro, overview]
+
+tokenizer:
+  hf_repo: Qwen/Qwen2.5-3B-Instruct        # count tokens exactly as the chat model does
+  fallback_chars_per_token: 4              # only used if the tokenizer can't be downloaded

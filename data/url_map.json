@@ -1,0 +1,1833 @@
+{
+  "generated_at": "2026-12-17T20:36:24+00:00",
+  "how_to_review": "Set \"include\": false on any page that doesn't belong. To add a page, append {\"url\": ..., \"source\": \"manual\", \"include\": true} to an objective's candidates. Then run: python -m snowrag crawl. Re-running map keeps these decisions.",
+  "sitemap_urls": 9658,
+  "searchable_urls": 6436,
+  "domains": [
+    {
+      "id": "1.0",
+      "name": "Data Movement",
+      "guide_links": [
+        {
+          "url": "https://docs.snowflake.com/en/sql-reference/sql/copy-into-table",
+          "title": "COPY INTO (Documentation)",
+          "original_url": "https://docs.snowflake.com/en/sql-reference/sql/copy-into-table.html",
+          "note": "in sitemap",
+          "source": "guide_link",
+          "include": true
+        },
+        {
+          "url": "https://docs.snowflake.com/en/guides-overview-loading-data",
+          "title": "Loading Data into Snowflake (Documentation)",
+          "original_url": "https://docs.snowflake.com/en/user-guide-data-load.html",
+          "note": "redirected",
+          "source": "guide_link",
+          "include": true
+        },
+        {
+          "url": "https://docs.snowflake.com/en/sql-reference/sql/desc-stage",
+          "title": "DESCRIBE STAGE (Documentation)",
+          "original_url": "https://docs.snowflake.com/en/sql-reference/sql/desc-stage.html",
+          "note": "in sitemap",
+          "source": "guide_link",
+          "include": true
+        },
+        {
+          "url": "https://docs.snowflake.com/en/user-guide/data-load-tutorials",
+          "title": "Data Loading Tutorials (Documentation)",
+          "original_url": "https://docs.snowflake.com/en/user-guide/data-load-tutorials.html",
+          "note": "in sitemap",
+          "source": "guide_link",
+          "include": true
+        },
+        {
+          "url": "https://docs.snowflake.com/en/sql-reference/sql/create-file-format",
+          "title": "CREATE FILE FORMAT (Documentation)",
+          "original_url": "https://docs.snowflake.com/en/sql-reference/sql/create-file-format.html",
+          "note": "in sitemap",
+          "source": "guide_link",
+          "include": true
+        },
+        {
+          "url": "https://docs.snowflake.com/en/user-guide/data-pipelines-intro",
+          "title": "Continuous Data Pipelines (Documentation)",
+          "original_url": "https://docs.snowflake.com/en/user-guide/data-pipelines.html",
+          "note": "redirected",
+          "source": "guide_link",
+          "include": true
+        },
+        {
+          "url": "https://docs.snowflake.com/en/sql-reference/functions/validate_pipe_load",
+          "title": "VALIDATE_PIPE_LOAD (Documentation)",
+          "original_url": "https://docs.snowflake.com/en/sql-reference/functions/validate_pipe_load.html",
+          "note": "in sitemap",
+          "source": "guide_link",
+          "include": true
+        },
+        {
+          "url": "https://docs.snowflake.com/en/sql-reference/functions/copy_history",
+          "title": "COPY_HISTORY (Documentation)",
+          "original_url": "https://docs.snowflake.com/en/sql-reference/functions/copy_history.html",
+          "note": "in sitemap",
+          "source": "guide_link",
+          "include": true
+        },
+        {
+          "url": "https://docs.snowflake.com/en/user-guide/databases",
+          "title": "Databases, Tables & Views (Documentation)",
+          "original_url": "https://docs.snowflake.com/en/user-guide/databases.html",
+          "note": "in sitemap",
+          "source": "guide_link",
+          "include": true
+        },
+        {
+          "url": "https://docs.snowflake.com/en/sql-reference/sql/create-stream",
+          "title": "CREATE STREAM (Documentation)",
+          "original_url": "https://docs.snowflake.com/en/sql-reference/sql/create-stream.html",
+          "note": "in sitemap",
+          "source": "guide_link",
+          "include": true
+        },
+        {
+          "url": "https://docs.snowflake.com/en/sql-reference/sql/create-task",
+          "title": "CREATE TASK (Documentation)",
+          "original_url": "https://docs.snowflake.com/en/sql-reference/sql/create-task.html",
+          "note": "in sitemap",
+          "source": "guide_link",
+          "include": true
+        },
+        {
+          "url": "https://docs.snowflake.com/en/guides-overview-connecting",
+          "title": "Connectors & Drivers (Documentation)",
+          "original_url": "https://docs.snowflake.com/en/user-guide/conns-drivers.html",
+          "note": "redirected",
+          "source": "guide_link",
+          "include": true
+        },
+        {
+          "url": "https://docs.snowflake.com/en/guides-overview-sharing",
+          "title": "Sharing Data Securely in Snowflake (Documentation)",
+          "original_url": "https://docs.snowflake.com/en/user-guide-data-share.html",
+          "note": "redirected",
+          "source": "guide_link",
+          "include": true
+        },
+        {
+          "url": "https://docs.snowflake.com/en/sql-reference/sql/create-external-table",
+          "title": "CREATE EXTERNAL TABLE (Documentation)",
+          "original_url": "https://docs.snowflake.com/en/sql-reference/sql/create-external-table.html#usage-notes",
+          "note": "in sitemap",
+          "source": "guide_link",
+          "include": true
+        }
+      ],
+      "objectives": [
+        {
+          "id": "1.1",
+          "text": "Given a data set, load data into Snowflake.",
+          "candidates": [
+            {
+              "url": "https://docs.snowflake.com/en/user-guide/data-load-considerations",
+              "score": 1.0,
+              "matched_query": "Outline considerations for data loading",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/user-guide/data-load-considerations-load",
+              "score": 1.0,
+              "matched_query": "Outline considerations for data loading",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/user-guide/data-load-considerations-manage",
+              "score": 1.0,
+              "matched_query": "Outline considerations for data loading",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/sql-reference/classes/classification_profile/methods/set_enable_tag_based_sensitive_data_exclusion",
+              "score": 0.598,
+              "matched_query": "Given a data set, load data into Snowflake.",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/sql-reference/sql/alter-iceberg-table-alter-column-set-data-type",
+              "score": 0.598,
+              "matched_query": "Given a data set, load data into Snowflake.",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/guides-overview-loading-data",
+              "score": 0.575,
+              "matched_query": "Given a data set, load data into Snowflake.",
+              "source": "sitemap",
+              "include": true
+            }
+          ],
+          "unmatched_queries": [
+            "Define data loading features and potential impact"
+          ]
+        },
+        {
+          "id": "1.2",
+          "text": "Ingest data of various formats through the mechanics of Snowflake.",
+          "candidates": [
+            {
+              "url": "https://docs.snowflake.com/en/sql-reference/external-functions-data-format",
+              "score": 1.0,
+              "matched_query": "Required data formats",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/sql-reference/sql/alter-stage",
+              "score": 1.0,
+              "matched_query": "Outline Stages",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/sql-reference/sql/create-stage",
+              "score": 1.0,
+              "matched_query": "Outline Stages",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/sql-reference/sql/show-stages",
+              "score": 1.0,
+              "matched_query": "Outline Stages",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/user-guide/semistructured-data-formats",
+              "score": 1.0,
+              "matched_query": "Required data formats",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/sql-reference/sql-format-models",
+              "score": 0.763,
+              "matched_query": "Required data formats",
+              "source": "sitemap",
+              "include": true
+            }
+          ],
+          "unmatched_queries": [
+            "Ingest data of various formats through the mechanics of Snowflake."
+          ]
+        },
+        {
+          "id": "1.3",
+          "text": "Troubleshoot data ingestion.",
+          "candidates": [
+            {
+              "url": "https://docs.snowflake.com/en/user-guide/data-integration/openflow/connectors/google-drive/setup-simple-ingest",
+              "score": 0.631,
+              "matched_query": "Troubleshoot data ingestion.",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/user-guide/data-integration/openflow/connectors/streaming/configuring-avro-data-type-ingestion",
+              "score": 0.631,
+              "matched_query": "Troubleshoot data ingestion.",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/user-guide/data-integration/openflow/connectors/streaming/configuring-protobuf-data-type-ingestion",
+              "score": 0.631,
+              "matched_query": "Troubleshoot data ingestion.",
+              "source": "sitemap",
+              "include": true
+            }
+          ],
+          "unmatched_queries": []
+        },
+        {
+          "id": "1.4",
+          "text": "Design, build and troubleshoot continuous data pipelines.",
+          "candidates": [
+            {
+              "url": "https://docs.snowflake.com/en/sql-reference/sql/alter-stage",
+              "score": 1.0,
+              "matched_query": "Stages",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/sql-reference/sql/create-stage",
+              "score": 1.0,
+              "matched_query": "Stages",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/sql-reference/sql/create-stream",
+              "score": 1.0,
+              "matched_query": "Streams",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/sql-reference/sql/create-task",
+              "score": 1.0,
+              "matched_query": "Tasks",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/sql-reference/sql/show-stages",
+              "score": 1.0,
+              "matched_query": "Stages",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/sql-reference/sql/show-tasks",
+              "score": 1.0,
+              "matched_query": "Tasks",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/user-guide/data-load-snowpipe-intro",
+              "score": 1.0,
+              "matched_query": "Snowpipe",
+              "source": "sitemap",
+              "include": true,
+              "note": "Bullets 'Snowpipe' and 'Auto ingest as compared to Rest API' (H2 'How Snowpipe works'). Same tie-break gap."
+            },
+            {
+              "url": "https://docs.snowflake.com/en/user-guide/data-load-snowpipe-manage",
+              "score": 1.0,
+              "matched_query": "Snowpipe",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/user-guide/snowpipe-streaming/snowpipe-streaming-table-support",
+              "score": 1.0,
+              "matched_query": "Snowpipe",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/user-guide/streams-intro",
+              "score": 1.0,
+              "matched_query": "Streams",
+              "source": "sitemap",
+              "include": true,
+              "note": "Bullet 'Streams'. Same tie-break gap as tasks-intro."
+            },
+            {
+              "url": "https://docs.snowflake.com/en/user-guide/streams-manage",
+              "score": 1.0,
+              "matched_query": "Streams",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/user-guide/tasks-intro",
+              "score": 1.0,
+              "matched_query": "Tasks",
+              "source": "sitemap",
+              "include": true,
+              "note": "Bullet 'Tasks'. The conceptual intro page; the IDF tie-break ranked it 11th of 59 ties because 'intro' is a rare URL word."
+            },
+            {
+              "url": "https://docs.snowflake.com/en/user-guide/multi-location-resilience-data-pipelines-troubleshoot",
+              "score": 0.576,
+              "matched_query": "Design, build and troubleshoot continuous data pipelines.",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/developer-guide/snowflake-ml/feature-store/online-feature-store-ingest-api-reference",
+              "score": 0.523,
+              "matched_query": "Auto ingest as compared to Rest API",
+              "source": "sitemap",
+              "include": true
+            }
+          ],
+          "unmatched_queries": [
+            "Design a data pipeline that forces uniqueness but is not unique."
+          ]
+        },
+        {
+          "id": "1.5",
+          "text": "Analyze and differentiate types of data pipelines.",
+          "candidates": [
+            {
+              "url": "https://docs.snowflake.com/en/developer-guide/snowflake-cli/data-pipelines/overview",
+              "score": 1.0,
+              "matched_query": "Analyze and differentiate types of data pipelines.",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/user-guide/data-pipelines-examples",
+              "score": 1.0,
+              "matched_query": "Analyze and differentiate types of data pipelines.",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/user-guide/data-pipelines-intro",
+              "score": 1.0,
+              "matched_query": "Analyze and differentiate types of data pipelines.",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/developer-guide/stored-procedures-vs-udfs",
+              "score": 0.598,
+              "matched_query": "Create and deploy UDFs and Stored Procedures using Snowpark",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/developer-guide/udf-stored-procedure-constraints",
+              "score": 0.598,
+              "matched_query": "Create and deploy UDFs and Stored Procedures using Snowpark",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/developer-guide/udf-stored-procedure-security-practices",
+              "score": 0.598,
+              "matched_query": "Create and deploy UDFs and Stored Procedures using Snowpark",
+              "source": "sitemap",
+              "include": true
+            }
+          ],
+          "unmatched_queries": [
+            "Understand Snowpark architecture (client vs server)",
+            "Design and use the Snowflake SLQ API"
+          ]
+        },
+        {
+          "id": "1.6",
+          "text": "Install, configure, and use connectors to connect to Snowflake.",
+          "candidates": [
+            {
+              "url": "https://docs.snowflake.com/en/developer-guide/python-connector/python-connector-connect",
+              "score": 1.0,
+              "matched_query": "Install, configure, and use connectors to connect to Snowflake.",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/user-guide/data-integration/openflow/connectors/mongodb/connect",
+              "score": 1.0,
+              "matched_query": "Install, configure, and use connectors to connect to Snowflake.",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/user-guide/kafka-connector/about-kafka-connect",
+              "score": 1.0,
+              "matched_query": "Install, configure, and use connectors to connect to Snowflake.",
+              "source": "sitemap",
+              "include": true
+            }
+          ],
+          "unmatched_queries": []
+        },
+        {
+          "id": "1.7",
+          "text": "Design and build data sharing solutions.",
+          "candidates": [
+            {
+              "url": "https://docs.snowflake.com/en/sql-reference/data-sharing-usage",
+              "score": 1.0,
+              "matched_query": "Design and build data sharing solutions.",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/user-guide/data-sharing-intro",
+              "score": 1.0,
+              "matched_query": "Design and build data sharing solutions.",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/user-guide/data-sharing-secure-views",
+              "score": 1.0,
+              "matched_query": "Create a secure view",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/user-guide/data-sharing-views",
+              "score": 1.0,
+              "matched_query": "Design and build data sharing solutions.",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/user-guide/views-secure",
+              "score": 1.0,
+              "matched_query": "Create a secure view",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/guides-overview-secure",
+              "score": 0.503,
+              "matched_query": "Create a secure view",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/user-guide/data-sharing-provider",
+              "source": "manual",
+              "include": true,
+              "note": "Objective 'Design and build data sharing solutions'. Title 'Create and configure shares'. Was a sitemap match until the intro/overview stopwords made data-sharing-intro win the tie."
+            }
+          ],
+          "unmatched_queries": [
+            "Implement row level filtering"
+          ]
+        },
+        {
+          "id": "1.8",
+          "text": "Outline when to use External Tables and define how they work.",
+          "candidates": [
+            {
+              "url": "https://docs.snowflake.com/en/sql-reference/sql/create-materialized-view",
+              "score": 1.0,
+              "matched_query": "Materialized views",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/sql-reference/sql/show-materialized-views",
+              "score": 1.0,
+              "matched_query": "Materialized views",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/user-guide/views-materialized",
+              "score": 1.0,
+              "matched_query": "Materialized views",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/sql-reference/sql/alter-iceberg-table-partition-evolution",
+              "score": 0.735,
+              "matched_query": "Partitioning external tables",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/user-guide/tables-micro-partitions",
+              "score": 0.735,
+              "matched_query": "Partitioning external tables",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/developer-guide/snowflake-ml/process-data-across-partitions",
+              "score": 0.577,
+              "matched_query": "Partitioned data unloading",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/guides-overview-unloading-data",
+              "score": 0.539,
+              "matched_query": "Partitioned data unloading",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/user-guide/data-unload-overview",
+              "score": 0.539,
+              "matched_query": "Partitioned data unloading",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/developer-guide/snowflake-ml/model-registry/partitioned-models",
+              "score": 0.511,
+              "matched_query": "Partitioning external tables",
+              "source": "sitemap",
+              "include": true
+            }
+          ],
+          "unmatched_queries": [
+            "Outline when to use External Tables and define how they work."
+          ]
+        }
+      ],
+      "skipped_links": [
+        {
+          "title": "Accelerating Data Engineering with Snowflake & dbt (lab guide)",
+          "url": "https://guides.snowflake.com/guide/data_engineering_with_dbt/index.html?index=..%2F..index#0",
+          "reason": "not a docs page"
+        },
+        {
+          "title": "Auto-Ingest Twitter Data into Snowflake (lab guide)",
+          "url": "https://guides.snowflake.com/guide/auto_ingest_twitter_data/index.html?index=..%2F..index#0",
+          "reason": "not a docs page"
+        },
+        {
+          "title": "Automating Data Pipelines to Drive Marketing Analytics with Snowflake & Fivetran (lab guide)",
+          "url": "https://guides.snowflake.com/guide/vhol_fivetran/index.html?index=..%2F..index#0",
+          "reason": "not a docs page"
+        },
+        {
+          "title": "Support for Calling External functions via Google Cloud API Gateway Now in Public Preview (blog)",
+          "url": "https://www.snowflake.com/blog/support-for-calling-external-functions-via-google-cloud-api-gateway-now-in-public-preview/",
+          "reason": "not a docs page"
+        },
+        {
+          "title": "Snowflake and Spark, Part 2: Pushing Spark Query (Blog)",
+          "url": "https://www.snowflake.com/blog/snowflake-spark-part-2-pushing-query-processing/",
+          "reason": "not a docs page"
+        },
+        {
+          "title": "Fetching Query Results From Snowflake (Blog)",
+          "url": "https://www.snowflake.com/blog/fetching-query-results-from-snowflake-just-got-a-lot-faster-with-apache-arrow/",
+          "reason": "not a docs page"
+        },
+        {
+          "title": "Moving from On-Premises ETL to Cloud-Driven ELT (White paper)",
+          "url": "https://resources.snowflake.com/data-engineering/moving-from-on-premises-etl-to-cloud-driven-elt",
+          "reason": "not a docs page"
+        }
+      ]
+    },
+    {
+      "id": "2.0",
+      "name": "Performance Optimization",
+      "guide_links": [
+        {
+          "url": "https://docs.snowflake.com/en/guides-overview-queries",
+          "title": "Queries (Documentation)",
+          "original_url": "https://docs.snowflake.com/en/user-guide/querying.html",
+          "note": "redirected",
+          "source": "guide_link",
+          "include": true
+        },
+        {
+          "url": "https://docs.snowflake.com/en/sql-reference/functions-system",
+          "title": "System Functions (Documentation)",
+          "original_url": "https://docs.snowflake.com/en/sql-reference/functions-system.html",
+          "note": "in sitemap",
+          "source": "guide_link",
+          "include": true
+        },
+        {
+          "url": "https://docs.snowflake.com/en/sql-reference/account-usage",
+          "title": "Account Usage (Documentation)",
+          "original_url": "https://docs.snowflake.com/en/sql-reference/account-usage.html",
+          "note": "in sitemap",
+          "source": "guide_link",
+          "include": true
+        },
+        {
+          "url": "https://docs.snowflake.com/en/sql-reference/functions/query_history",
+          "title": "QUERY_HISTORY, QUERY_HISTORY_BY_* (Documentation)",
+          "original_url": "https://docs.snowflake.com/en/sql-reference/functions/query_history.html",
+          "note": "in sitemap",
+          "source": "guide_link",
+          "include": true
+        },
+        {
+          "url": "https://docs.snowflake.com/en/user-guide/ui-snowsight-activity",
+          "title": "Analyzing Queries Using Query Profile (Documentation)",
+          "original_url": "https://docs.snowflake.com/en/user-guide/ui-query-profile.html#exploding-joins",
+          "note": "redirected",
+          "source": "guide_link",
+          "include": true
+        },
+        {
+          "url": "https://docs.snowflake.com/en/user-guide/databases",
+          "title": "Databases, Tables & Views (Documentation)",
+          "original_url": "https://docs.snowflake.com/en/user-guide/databases.html",
+          "note": "in sitemap",
+          "source": "guide_link",
+          "include": true
+        },
+        {
+          "url": "https://docs.snowflake.com/en/user-guide/warehouses",
+          "title": "Virtual Warehouses (Documentation)",
+          "original_url": "https://docs.snowflake.com/en/user-guide/warehouses.html",
+          "note": "in sitemap",
+          "source": "guide_link",
+          "include": true
+        },
+        {
+          "url": "https://docs.snowflake.com/en/sql-reference/functions/copy_history",
+          "title": "COPY_HISTORY (Documentation)",
+          "original_url": "https://docs.snowflake.com/en/sql-reference/functions/copy_history.html",
+          "note": "in sitemap",
+          "source": "guide_link",
+          "include": true
+        },
+        {
+          "url": "https://docs.snowflake.com/en/sql-reference/account-usage/load_history",
+          "title": "LOAD_HISTORY View (Documentation)",
+          "original_url": "https://docs.snowflake.com/en/sql-reference/account-usage/load_history.html",
+          "note": "in sitemap",
+          "source": "guide_link",
+          "include": true
+        },
+        {
+          "url": "https://docs.snowflake.com/en/sql-reference/functions/task_history",
+          "title": "TASK_HISTORY (Documentation)",
+          "original_url": "https://docs.snowflake.com/en/sql-reference/functions/task_history.html",
+          "note": "in sitemap",
+          "source": "guide_link",
+          "include": true
+        },
+        {
+          "url": "https://docs.snowflake.com/en/sql-reference/account-usage/copy_history",
+          "title": "COPY_HISTORY View (Documentation)",
+          "original_url": "https://docs.snowflake.com/en/sql-reference/account-usage/copy_history.html",
+          "note": "in sitemap",
+          "source": "guide_link",
+          "include": true
+        },
+        {
+          "url": "https://docs.snowflake.com/en/sql-reference/sql/show-streams",
+          "title": "SHOW STREAMS (Documentation)",
+          "original_url": "https://docs.snowflake.com/en/sql-reference/sql/show-streams.html",
+          "note": "in sitemap",
+          "source": "guide_link",
+          "include": true
+        },
+        {
+          "url": "https://docs.snowflake.com/en/sql-reference/account-usage/pipe_usage_history",
+          "title": "PIPE_USAGE_HISTORY View (Documentation)",
+          "original_url": "https://docs.snowflake.com/en/sql-reference/account-usage/pipe_usage_history.html",
+          "note": "in sitemap",
+          "source": "guide_link",
+          "include": true
+        }
+      ],
+      "objectives": [
+        {
+          "id": "2.1",
+          "text": "Troubleshoot underperforming queries.",
+          "candidates": [
+            {
+              "url": "https://docs.snowflake.com/en/developer-guide/streamlit/migrations-and-upgrades/root-location",
+              "score": 0.5,
+              "matched_query": "Identify the root cause",
+              "source": "sitemap",
+              "include": false,
+              "note": "Excluded: 'root cause' matched the word 'root' in a Streamlit app-folder page. Nothing to do with query performance."
+            }
+          ],
+          "unmatched_queries": [
+            "Troubleshoot underperforming queries.",
+            "Identify underperforming queries",
+            "Outline telemetry around the operation",
+            "Increase efficiency"
+          ]
+        },
+        {
+          "id": "2.2",
+          "text": "Given a scenario, configure a solution for the best performance.",
+          "candidates": [
+            {
+              "url": "https://docs.snowflake.com/en/guides-overview-performance",
+              "score": 1.0,
+              "matched_query": "Given a scenario, configure a solution for the best performance.",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/sql-reference/sql/create-materialized-view",
+              "score": 1.0,
+              "matched_query": "Materialized views",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/sql-reference/sql/desc-search-optimization",
+              "score": 1.0,
+              "matched_query": "Search optimization",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/sql-reference/sql/show-materialized-views",
+              "score": 1.0,
+              "matched_query": "Materialized views",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/user-guide/performance-explorer",
+              "score": 1.0,
+              "matched_query": "Given a scenario, configure a solution for the best performance.",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/user-guide/performance-query-options",
+              "score": 1.0,
+              "matched_query": "Given a scenario, configure a solution for the best performance.",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/user-guide/search-optimization-service",
+              "score": 1.0,
+              "matched_query": "Search optimization",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/user-guide/search-optimization/monitoring-search-optimization",
+              "score": 1.0,
+              "matched_query": "Search optimization",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/user-guide/views-materialized",
+              "score": 1.0,
+              "matched_query": "Materialized views",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/user-guide/tables-micro-partitions",
+              "score": 0.511,
+              "matched_query": "Micro partitions and the impact of clustering",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/developer-guide/snowflake-app-runtime/scale-and-suspend",
+              "score": 0.5,
+              "matched_query": "Scale out as compared to scale in",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/developer-guide/snowpark-container-services/scaling-services",
+              "score": 0.5,
+              "matched_query": "Scale out as compared to scale in",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/user-guide/snowflake-cortex/opting-out",
+              "score": 0.5,
+              "matched_query": "Scale out as compared to scale in",
+              "source": "sitemap",
+              "include": true
+            }
+          ],
+          "unmatched_queries": [
+            "Clustering as compared to increasing warehouse size",
+            "Query complexity"
+          ]
+        },
+        {
+          "id": "2.3",
+          "text": "Outline and use caching features.",
+          "candidates": [
+            {
+              "url": "https://docs.snowflake.com/en/user-guide/performance-query-warehouse-cache",
+              "score": 0.635,
+              "matched_query": "Outline and use caching features.",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/user-guide/snowflake-cortex/aisql-caching",
+              "score": 0.635,
+              "matched_query": "Outline and use caching features.",
+              "source": "sitemap",
+              "include": true
+            }
+          ],
+          "unmatched_queries": []
+        },
+        {
+          "id": "2.4",
+          "text": "Monitor continuous data pipelines.",
+          "candidates": [
+            {
+              "url": "https://docs.snowflake.com/en/sql-reference/sql/alter-stage",
+              "score": 1.0,
+              "matched_query": "Stages",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/sql-reference/sql/create-stage",
+              "score": 1.0,
+              "matched_query": "Stages",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/sql-reference/sql/create-stream",
+              "score": 1.0,
+              "matched_query": "Streams",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/sql-reference/sql/create-task",
+              "score": 1.0,
+              "matched_query": "Tasks",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/sql-reference/sql/show-stages",
+              "score": 1.0,
+              "matched_query": "Stages",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/sql-reference/sql/show-tasks",
+              "score": 1.0,
+              "matched_query": "Tasks",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/user-guide/data-load-snowpipe-intro",
+              "score": 1.0,
+              "matched_query": "Snowpipe",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/user-guide/data-load-snowpipe-manage",
+              "score": 1.0,
+              "matched_query": "Snowpipe",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/user-guide/snowpipe-streaming/snowpipe-streaming-table-support",
+              "score": 1.0,
+              "matched_query": "Snowpipe",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/user-guide/streams-intro",
+              "score": 1.0,
+              "matched_query": "Streams",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/user-guide/streams-manage",
+              "score": 1.0,
+              "matched_query": "Streams",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/user-guide/tasks-intro",
+              "score": 1.0,
+              "matched_query": "Tasks",
+              "source": "sitemap",
+              "include": true
+            }
+          ],
+          "unmatched_queries": [
+            "Monitor continuous data pipelines."
+          ]
+        }
+      ],
+      "skipped_links": [
+        {
+          "title": "Resource Optimization: Performance (lab guide)",
+          "url": "https://guides.snowflake.com/guide/resource_optimization_performance_optimization/index.html?index=..%2F..index#0",
+          "reason": "not a docs page"
+        },
+        {
+          "title": "Resource Optimization: Usage Monitoring (lab guide)",
+          "url": "https://guides.snowflake.com/guide/resource_optimization_usage_monitoring/index.html?index=..%2F..index#0",
+          "reason": "not a docs page"
+        },
+        {
+          "title": "Building a Data Application (lab guide)",
+          "url": "https://guides.snowflake.com/guide/data_app/index.html?index=..%2F..index#0",
+          "reason": "not a docs page"
+        },
+        {
+          "title": "Performance Impact from Local and Remote Disk Spilling (Blog)",
+          "url": "https://community.snowflake.com/s/article/Performance-impact-from-local-and-remote-disk-spilling",
+          "reason": "not a docs page"
+        },
+        {
+          "title": "Snowflake: Visualizing Warehouse Performance (Blog)",
+          "url": "https://community.snowflake.com/s/article/Snowflake-Visualizing-Warehouse-Performance",
+          "reason": "not a docs page"
+        },
+        {
+          "title": "Caching in Snowflake Data Warehouse (Blog)",
+          "url": "https://community.snowflake.com/s/article/Caching-in-Snowflake-Data-Warehouse",
+          "reason": "not a docs page"
+        }
+      ]
+    },
+    {
+      "id": "3.0",
+      "name": "Storage & Data Protection",
+      "guide_links": [
+        {
+          "url": "https://docs.snowflake.com/en/user-guide/data-availability",
+          "title": "Snowflake Time Travel & Fail-safe (Documentation)",
+          "original_url": "https://docs.snowflake.com/en/user-guide/data-availability.html",
+          "note": "in sitemap",
+          "source": "guide_link",
+          "include": true
+        },
+        {
+          "url": "https://docs.snowflake.com/en/user-guide/databases",
+          "title": "Databases, Tables & Views (Documentation)",
+          "original_url": "https://docs.snowflake.com/en/user-guide/databases.html",
+          "note": "in sitemap",
+          "source": "guide_link",
+          "include": true
+        },
+        {
+          "url": "https://docs.snowflake.com/en/sql-reference/parameters",
+          "title": "Parameter Hierarchy and Types (Documentation)",
+          "original_url": "https://docs.snowflake.com/en/sql-reference/parameters.html#parameter-hierarchy-and-types",
+          "note": "in sitemap",
+          "source": "guide_link",
+          "include": true
+        },
+        {
+          "url": "https://docs.snowflake.com/en/user-guide/account-replication-intro",
+          "title": "Database Replication and Failover/Failback (Documentation)",
+          "original_url": "https://docs.snowflake.com/en/user-guide/database-replication-failover.html",
+          "note": "redirected",
+          "source": "guide_link",
+          "include": true
+        },
+        {
+          "url": "https://docs.snowflake.com/en/user-guide/data-pipelines-intro",
+          "title": "Continuous Data Pipelines (Documentation)",
+          "original_url": "https://docs.snowflake.com/en/user-guide/data-pipelines.html",
+          "note": "redirected",
+          "source": "guide_link",
+          "include": true
+        },
+        {
+          "url": "https://docs.snowflake.com/en/sql-reference/functions/system_clustering_information",
+          "title": "SYSTEM$CLUSTERING_INFORMATION (Documentation)",
+          "original_url": "https://docs.snowflake.com/en/sql-reference/functions/system_clustering_information.html",
+          "note": "in sitemap",
+          "source": "guide_link",
+          "include": true
+        },
+        {
+          "url": "https://docs.snowflake.com/en/sql-reference/functions/system_clustering_depth",
+          "title": "SYSTEM$CLUSTERING_DEPTH (Documentation)",
+          "original_url": "https://docs.snowflake.com/en/sql-reference/functions/system_clustering_depth.html",
+          "note": "in sitemap",
+          "source": "guide_link",
+          "include": true
+        }
+      ],
+      "objectives": [
+        {
+          "id": "3.1",
+          "text": "Implement data recovery features in Snowflake.",
+          "candidates": [
+            {
+              "url": "https://docs.snowflake.com/en/user-guide/data-time-travel",
+              "score": 1.0,
+              "matched_query": "Time Travel",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/user-guide/tables-iceberg-time-travel",
+              "score": 1.0,
+              "matched_query": "Time Travel",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/user-guide/snowflake-postgres/postgres-point-in-time-recovery",
+              "score": 0.577,
+              "matched_query": "Implement data recovery features in Snowflake.",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/sql-reference/functions/system_dbt_get_last_failed_run_target",
+              "score": 0.5,
+              "matched_query": "Fail-safe",
+              "source": "sitemap",
+              "include": true
+            }
+          ],
+          "unmatched_queries": []
+        },
+        {
+          "id": "3.2",
+          "text": "Outline the impact of Streams on Time Travel.",
+          "candidates": [
+            {
+              "url": "https://docs.snowflake.com/en/user-guide/data-time-travel",
+              "score": 0.51,
+              "matched_query": "Outline the impact of Streams on Time Travel.",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/user-guide/tables-iceberg-time-travel",
+              "score": 0.51,
+              "matched_query": "Outline the impact of Streams on Time Travel.",
+              "source": "sitemap",
+              "include": true
+            }
+          ],
+          "unmatched_queries": []
+        },
+        {
+          "id": "3.3",
+          "text": "Use System Functions to analyze Micro-partitions.",
+          "candidates": [
+            {
+              "url": "https://docs.snowflake.com/en/sql-reference/functions/system_clustering_depth",
+              "score": 1.0,
+              "matched_query": "Clustering depth",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/user-guide/tables-clustering-keys",
+              "score": 1.0,
+              "matched_query": "Cluster keys",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/user-guide/tables-micro-partitions",
+              "score": 0.778,
+              "matched_query": "Use System Functions to analyze Micro-partitions.",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/sql-reference/functions/automatic_clustering_history",
+              "score": 0.528,
+              "matched_query": "Cluster keys",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/user-guide/tables-clustering-manual",
+              "score": 0.528,
+              "matched_query": "Cluster keys",
+              "source": "sitemap",
+              "include": true
+            }
+          ],
+          "unmatched_queries": []
+        },
+        {
+          "id": "3.4",
+          "text": "Use Time Travel and Cloning to create new development environments.",
+          "candidates": [
+            {
+              "url": "https://docs.snowflake.com/en/sql-reference/sql/rollback",
+              "score": 1.0,
+              "matched_query": "Rollback",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/sql-reference/sql/create-backup-policy",
+              "score": 0.539,
+              "matched_query": "Backup databases",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/sql-reference/sql/create-backup-set",
+              "score": 0.539,
+              "matched_query": "Backup databases",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/user-guide/backups",
+              "score": 0.539,
+              "matched_query": "Backup databases",
+              "source": "sitemap",
+              "include": true
+            }
+          ],
+          "unmatched_queries": [
+            "Use Time Travel and Cloning to create new development environments.",
+            "Test changes before deployment"
+          ]
+        }
+      ],
+      "skipped_links": [
+        {
+          "title": "Getting Started with Time Travel (lab guide)",
+          "url": "https://guides.snowflake.com/guide/getting_started_with_time_travel/index.html?index=..%2F..index#0",
+          "reason": "not a docs page"
+        }
+      ]
+    },
+    {
+      "id": "4.0",
+      "name": "Security",
+      "guide_links": [
+        {
+          "url": "https://docs.snowflake.com/en/guides-overview-secure",
+          "title": "Managing Security in Snowflake (Documentation)",
+          "original_url": "https://docs.snowflake.com/en/user-guide-admin-security.html",
+          "note": "redirected",
+          "source": "guide_link",
+          "include": true
+        },
+        {
+          "url": "https://docs.snowflake.com/en/user-guide/ui-snowsight-gs",
+          "title": "Managing Your User Preferences (Documentation)",
+          "original_url": "https://docs.snowflake.com/en/user-guide/ui-preferences.html",
+          "note": "redirected",
+          "source": "guide_link",
+          "include": true
+        },
+        {
+          "url": "https://docs.snowflake.com/en/guides-overview-govern",
+          "title": "Managing Governance in Snowflake (Documentation)",
+          "original_url": "https://docs.snowflake.com/en/user-guide-admin-governance.html",
+          "note": "redirected",
+          "source": "guide_link",
+          "include": true
+        },
+        {
+          "url": "https://docs.snowflake.com/en/developer-guide/stored-procedure/stored-procedures-overview",
+          "title": "Stored Procedures (Documentation)",
+          "original_url": "https://docs.snowflake.com/en/sql-reference/stored-procedures.html",
+          "note": "redirected",
+          "source": "guide_link",
+          "include": true
+        },
+        {
+          "url": "https://docs.snowflake.com/en/sql-reference/sql/grant-privilege",
+          "title": "GRANT <privileges>…TO ROLE (Documentation)",
+          "original_url": "https://docs.snowflake.com/en/sql-reference/sql/grant-privilege.html",
+          "note": "in sitemap",
+          "source": "guide_link",
+          "include": true
+        },
+        {
+          "url": "https://docs.snowflake.com/en/sql-reference/sql/create-materialized-view",
+          "title": "CREATE MATERIALIZED VIEW (Documentation)",
+          "original_url": "https://docs.snowflake.com/en/sql-reference/sql/create-materialized-view.html",
+          "note": "in sitemap",
+          "source": "guide_link",
+          "include": true
+        }
+      ],
+      "objectives": [
+        {
+          "id": "4.1",
+          "text": "Outline Snowflake security principles.",
+          "candidates": [
+            {
+              "url": "https://docs.snowflake.com/en/user-guide/admin-security-fed-auth-overview",
+              "source": "manual",
+              "include": true,
+              "note": "Bullet 'Authentication methods': SSO. Title 'Overview of federated authentication and SSO'."
+            },
+            {
+              "url": "https://docs.snowflake.com/en/user-guide/key-pair-auth",
+              "source": "manual",
+              "include": true,
+              "note": "Bullet 'Authentication methods': Key Authentication. Title 'Key-pair authentication and key-pair rotation'."
+            },
+            {
+              "url": "https://docs.snowflake.com/en/user-guide/security-mfa",
+              "source": "manual",
+              "include": true,
+              "note": "Bullet 'Authentication methods': MFA. Title 'Multi-factor authentication (MFA)'."
+            },
+            {
+              "url": "https://docs.snowflake.com/en/user-guide/security-access-control-overview",
+              "source": "manual",
+              "include": true,
+              "note": "Bullet 'Role Based Access Control (RBAC)'. Also listed under 4.2."
+            },
+            {
+              "url": "https://docs.snowflake.com/en/user-guide/security-column-intro",
+              "source": "manual",
+              "include": true,
+              "note": "Bullet 'Column Level Security and how data masking works with RBAC'. Also listed under 4.3."
+            },
+            {
+              "url": "https://docs.snowflake.com/en/user-guide/security-column-advanced",
+              "source": "manual",
+              "include": true,
+              "note": "Same bullet, the RBAC side: H2s 'Context functions and role hierarchy', 'Combine CURRENT_ROLE and INVOKER_ROLE in masking policies'."
+            }
+          ],
+          "unmatched_queries": [
+            "Outline Snowflake security principles.",
+            "Authentication methods (Single Sign On (SSO), Key Authentication, Username/Password, Multi-factor Authentication (MFA))",
+            "Role Based Access Control (RBAC)",
+            "Column Level Security and how data masking works with RBAC to secure sensitive data"
+          ]
+        },
+        {
+          "id": "4.2",
+          "text": "Outline the system defined roles and when they should be applied.",
+          "candidates": [
+            {
+              "url": "https://docs.snowflake.com/en/user-guide/security-access-control-overview",
+              "source": "manual",
+              "include": true,
+              "note": "All three bullets: names SECURITYADMIN 8x, USERADMIN 5x, SYSADMIN 6x, 'system-defined role' 8x."
+            },
+            {
+              "url": "https://docs.snowflake.com/en/user-guide/security-access-control-considerations",
+              "source": "manual",
+              "include": true,
+              "note": "Bullet '...including best practices usage in each case'. Title 'Access control best practices'."
+            },
+            {
+              "url": "https://docs.snowflake.com/en/user-guide/security-access-control-privileges",
+              "source": "manual",
+              "include": false,
+              "note": "Rejected: ~30k-token alphabetical privilege reference, mostly tables of near-identical rows (retrieval noise). grant-privilege is already in the corpus."
+            }
+          ],
+          "unmatched_queries": [
+            "Outline the system defined roles and when they should be applied.",
+            "The purpose of each of the System Defined Roles including best practices usage in each case",
+            "The primary differences between SECURITYADMIN and USERADMIN roles",
+            "The difference between the purpose and usage of the USERADMIN/ SECURITYADMIN roles and SYSADMIN"
+          ]
+        },
+        {
+          "id": "4.3",
+          "text": "Manage Data Governance.",
+          "candidates": [
+            {
+              "url": "https://docs.snowflake.com/en/user-guide/object-tagging/introduction",
+              "score": 1.0,
+              "matched_query": "Use methods and best practices for Object Tagging",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/user-guide/object-tagging/monitor",
+              "score": 1.0,
+              "matched_query": "Use methods and best practices for Object Tagging",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/user-guide/object-tagging/snowflake-provided-tags",
+              "score": 1.0,
+              "matched_query": "Use methods and best practices for Object Tagging",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-search/cortex-search-data-governance-inheritance",
+              "score": 1.0,
+              "matched_query": "Manage Data Governance.",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/guides-overview-ai-govern",
+              "score": 0.774,
+              "matched_query": "Manage Data Governance.",
+              "source": "sitemap",
+              "include": false,
+              "note": "Excluded: 'Manage Data Governance' matched an AI-governance page; the objective's governance topics are masking, row access policies and tagging."
+            },
+            {
+              "url": "https://docs.snowflake.com/en/guides-overview-govern",
+              "score": 0.774,
+              "matched_query": "Manage Data Governance.",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/sql-reference/sql/alter-row-access-policy",
+              "score": 0.533,
+              "matched_query": "Explain the options available to support row level security using Snowflake Row Access Policies",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/sql-reference/sql/create-row-access-policy",
+              "score": 0.533,
+              "matched_query": "Explain the options available to support row level security using Snowflake Row Access Policies",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/sql-reference/sql/show-row-access-policies",
+              "score": 0.533,
+              "matched_query": "Explain the options available to support row level security using Snowflake Row Access Policies",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/user-guide/security-column-intro",
+              "source": "manual",
+              "include": true,
+              "note": "Bullet 'options ... including Dynamic Data Masking and External Tokenization': has H2 'Choosing Dynamic Data Masking or External Tokenization'."
+            },
+            {
+              "url": "https://docs.snowflake.com/en/user-guide/security-column-ddm-intro",
+              "source": "manual",
+              "include": true,
+              "note": "Bullets on Dynamic Data Masking and 'DDL required to manage DDM' (H2 'Dynamic Data Masking DDL'). Slug says 'ddm', so word matching missed it."
+            },
+            {
+              "url": "https://docs.snowflake.com/en/user-guide/security-column-ddm-use",
+              "source": "manual",
+              "include": true,
+              "note": "Bullet 'methods and best practices for creating and applying masking policies'. Title 'Using Dynamic Data Masking'."
+            },
+            {
+              "url": "https://docs.snowflake.com/en/user-guide/security-column-ext-token-intro",
+              "source": "manual",
+              "include": true,
+              "note": "Bullet '... and External Tokenization'. Title 'Understanding External Tokenization'."
+            },
+            {
+              "url": "https://docs.snowflake.com/en/user-guide/security-row-intro",
+              "source": "manual",
+              "include": true,
+              "note": "Bullet 'row level security using Snowflake Row Access Policies'. Title 'Understanding row access policies'."
+            },
+            {
+              "url": "https://docs.snowflake.com/en/user-guide/security-row-using",
+              "source": "manual",
+              "include": true,
+              "note": "Bullet 'DDL required to manage ... Row Access Policies'. H2 'Implement row access policies'."
+            }
+          ],
+          "unmatched_queries": [
+            "Explain the options available to support column level security including Dynamic Data Masking and External Tokenization",
+            "Use DDL required to manage Dynamic Data Masking and Row Access Policies",
+            "Use methods and best practices for creating and applying masking policies on data"
+          ]
+        }
+      ],
+      "skipped_links": [
+        {
+          "title": "Snowflake RBAC Security Prefers Role Inheritance to Role Composition (Blog)",
+          "url": "https://community.snowflake.com/s/article/snowflake-rbac-security-prefers-role-inheritance-to-role-composition",
+          "reason": "not a docs page"
+        }
+      ]
+    },
+    {
+      "id": "5.0",
+      "name": "Data Transformation",
+      "guide_links": [
+        {
+          "url": "https://docs.snowflake.com/en/developer-guide/udf/udf-overview",
+          "title": "UDFs (User-Defined Functions) (Documentation)",
+          "original_url": "https://docs.snowflake.com/en/sql-reference/user-defined-functions.html",
+          "note": "redirected",
+          "source": "guide_link",
+          "include": true
+        },
+        {
+          "url": "https://docs.snowflake.com/en/sql-reference/external-functions",
+          "title": "External Functions (Documentation)",
+          "original_url": "https://docs.snowflake.com/en/sql-reference/external-functions.html",
+          "note": "in sitemap",
+          "source": "guide_link",
+          "include": true
+        },
+        {
+          "url": "https://docs.snowflake.com/en/sql-reference/sql/create-external-function",
+          "title": "CREATE EXTERNAL FUNCTION (Documentation)",
+          "original_url": "https://docs.snowflake.com/en/sql-reference/sql/create-external-function.html",
+          "note": "in sitemap",
+          "source": "guide_link",
+          "include": true
+        },
+        {
+          "url": "https://docs.snowflake.com/en/sql-reference/sql/create-api-integration",
+          "title": "CREATE API INTEGRATION (Documentation)",
+          "original_url": "https://docs.snowflake.com/en/sql-reference/sql/create-api-integration.html",
+          "note": "in sitemap",
+          "source": "guide_link",
+          "include": true
+        },
+        {
+          "url": "https://docs.snowflake.com/en/sql-reference/transactions",
+          "title": "Transactions (Documentation)",
+          "original_url": "https://docs.snowflake.com/en/sql-reference/transactions.html",
+          "note": "in sitemap",
+          "source": "guide_link",
+          "include": true
+        },
+        {
+          "url": "https://docs.snowflake.com/en/developer-guide/stored-procedure/stored-procedures-overview",
+          "title": "Stored Procedures (Documentation)",
+          "original_url": "https://docs.snowflake.com/en/sql-reference/stored-procedures.html",
+          "note": "redirected",
+          "source": "guide_link",
+          "include": true
+        },
+        {
+          "url": "https://docs.snowflake.com/en/sql-reference/functions/try_parse_json",
+          "title": "TRY_PARSE_JSON (Documentation)",
+          "original_url": "https://docs.snowflake.com/en/sql-reference/functions/try_parse_json.html",
+          "note": "in sitemap",
+          "source": "guide_link",
+          "include": true
+        },
+        {
+          "url": "https://docs.snowflake.com/en/guides-overview-queries",
+          "title": "Queries (Documentation)",
+          "original_url": "https://docs.snowflake.com/en/user-guide/querying.html",
+          "note": "redirected",
+          "source": "guide_link",
+          "include": true
+        },
+        {
+          "url": "https://docs.snowflake.com/en/user-guide/semistructured-intro",
+          "title": "Semi-Structured Data (Documentation)",
+          "original_url": "https://docs.snowflake.com/en/user-guide/semistructured-concepts.html",
+          "note": "redirected",
+          "source": "guide_link",
+          "include": true
+        },
+        {
+          "url": "https://docs.snowflake.com/en/user-guide/databases",
+          "title": "Databases, Tables & Views (Documentation)",
+          "original_url": "https://docs.snowflake.com/en/user-guide/databases.html",
+          "note": "in sitemap",
+          "source": "guide_link",
+          "include": true
+        },
+        {
+          "url": "https://docs.snowflake.com/en/developer-guide/snowpark/index",
+          "title": "Snowpark (Documentation )",
+          "original_url": "https://docs.snowflake.com/en/developer-guide/snowpark/index.html",
+          "note": "not in sitemap but reachable",
+          "source": "guide_link",
+          "include": true
+        }
+      ],
+      "objectives": [
+        {
+          "id": "5.1",
+          "text": "Define User-Defined Functions (UDFs) and outline how to use them.",
+          "candidates": [
+            {
+              "url": "https://docs.snowflake.com/en/developer-guide/secure-udf-procedure",
+              "score": 1.0,
+              "matched_query": "Secure UDFs",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/developer-guide/udf-stored-procedure-security-practices",
+              "score": 1.0,
+              "matched_query": "Secure UDFs",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/developer-guide/udf/javascript/udf-javascript-introduction",
+              "score": 1.0,
+              "matched_query": "JavaScript UDFs",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/developer-guide/udf/javascript/udf-javascript-limitations",
+              "score": 1.0,
+              "matched_query": "JavaScript UDFs",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/developer-guide/udf/javascript/udf-javascript-troubleshooting",
+              "score": 1.0,
+              "matched_query": "JavaScript UDFs",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/developer-guide/udf/sql/udf-sql-troubleshooting",
+              "score": 1.0,
+              "matched_query": "SQL UDFs",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/developer-guide/udf/udf-creating-sql",
+              "score": 1.0,
+              "matched_query": "SQL UDFs",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/sql-reference/ddl-udf",
+              "score": 1.0,
+              "matched_query": "SQL UDFs",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/sql-reference/functions/system_get_predecessor_return_value",
+              "score": 0.556,
+              "matched_query": "Returning table value as compared to scalar value",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/sql-reference/functions/system_set_return_value",
+              "score": 0.556,
+              "matched_query": "Returning table value as compared to scalar value",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/developer-guide/udf/udf-overview",
+              "score": 0.522,
+              "matched_query": "Secure UDFs",
+              "source": "sitemap",
+              "include": true
+            }
+          ],
+          "unmatched_queries": [
+            "Define User-Defined Functions (UDFs) and outline how to use them."
+          ]
+        },
+        {
+          "id": "5.2",
+          "text": "Define and create External Functions.",
+          "candidates": [
+            {
+              "url": "https://docs.snowflake.com/en/sql-reference/external-functions",
+              "score": 1.0,
+              "matched_query": "Define and create External Functions.",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/sql-reference/external-functions-best-practices",
+              "score": 1.0,
+              "matched_query": "Define and create External Functions.",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/sql-reference/external-functions-creating-azure-ui-security-policy",
+              "score": 1.0,
+              "matched_query": "Secure External Functions",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/sql-reference/external-functions-creating-gcp-ui-security-policy",
+              "score": 1.0,
+              "matched_query": "Secure External Functions",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/sql-reference/external-functions-security",
+              "score": 1.0,
+              "matched_query": "Secure External Functions",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/sql-reference/sql/create-external-function",
+              "score": 1.0,
+              "matched_query": "Define and create External Functions.",
+              "source": "sitemap",
+              "include": true
+            }
+          ],
+          "unmatched_queries": []
+        },
+        {
+          "id": "5.3",
+          "text": "Design, Build, and Leverage Stored Procedures.",
+          "candidates": [
+            {
+              "url": "https://docs.snowflake.com/en/developer-guide/stored-procedure/stored-procedures-overview",
+              "score": 1.0,
+              "matched_query": "Design, Build, and Leverage Stored Procedures.",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/developer-guide/stored-procedure/stored-procedures-usage",
+              "score": 1.0,
+              "matched_query": "Design, Build, and Leverage Stored Procedures.",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/sql-reference-stored-procedures",
+              "score": 1.0,
+              "matched_query": "Design, Build, and Leverage Stored Procedures.",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/sql-reference/sql/desc-transaction",
+              "score": 0.597,
+              "matched_query": "Transaction management",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/sql-reference/sql/show-transactions",
+              "score": 0.597,
+              "matched_query": "Transaction management",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/sql-reference/transactions",
+              "score": 0.597,
+              "matched_query": "Transaction management",
+              "source": "sitemap",
+              "include": true
+            }
+          ],
+          "unmatched_queries": []
+        },
+        {
+          "id": "5.4",
+          "text": "Handle and transform semi-structured data.",
+          "candidates": [
+            {
+              "url": "https://docs.snowflake.com/en/user-guide/search-optimization/semi-structured-queries",
+              "score": 0.638,
+              "matched_query": "Handle and transform semi-structured data.",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/user-guide/semi-structured-tutorials",
+              "score": 0.638,
+              "matched_query": "Handle and transform semi-structured data.",
+              "source": "sitemap",
+              "include": true
+            }
+          ],
+          "unmatched_queries": [
+            "Traverse and transform semi-structured data to structured data"
+          ]
+        },
+        {
+          "id": "5.5",
+          "text": "Use Snowpark for data transformation.",
+          "candidates": [
+            {
+              "url": "https://docs.snowflake.com/en/developer-guide/snowpark-connect/snowpark-connect-samples-file-transformation",
+              "score": 0.85,
+              "matched_query": "Use Snowpark for data transformation.",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/developer-guide/snowflake-ml/transform-data",
+              "score": 0.701,
+              "matched_query": "Use Snowpark for data transformation.",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/user-guide/data-load-transform",
+              "score": 0.701,
+              "matched_query": "Use Snowpark for data transformation.",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/developer-guide/snowpark-connect/snowpark-connect-dataframe-support",
+              "score": 0.648,
+              "matched_query": "Join Snowpark dataframes",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/developer-guide/snowpark/python/working-with-dataframes",
+              "score": 0.648,
+              "matched_query": "Join Snowpark dataframes",
+              "source": "sitemap",
+              "include": true
+            },
+            {
+              "url": "https://docs.snowflake.com/en/developer-guide/snowpark/scala/working-with-dataframes",
+              "score": 0.648,
+              "matched_query": "Join Snowpark dataframes",
+              "source": "sitemap",
+              "include": true
+            }
+          ],
+          "unmatched_queries": [
+            "Query and filter data using the Snowpark library"
+          ]
+        }
+      ],
+      "skipped_links": [
+        {
+          "title": "Snowflake For Data Engineering – Easily Ingest, Transform and Deliver Data for Up-To-The Moment Insight (white paper)",
+          "url": "https://resources.snowflake.com/data-engineering-2/snowflake-for-data-engineering-easily-ingest-transform-and-deliver-data-for-up-to-the-moment-insight",
+          "reason": "not a docs page"
+        },
+        {
+          "title": "Bringing Extensibility to Data Pipelines: What’s New with Snowflake External Functions (blog)",
+          "url": "https://www.snowflake.com/blog/bringing-extensibility-to-data-pipelines-whats-new-with-snowflake-external-functions/",
+          "reason": "not a docs page"
+        },
+        {
+          "title": "Generating a JSON Dataset Using Relational Data in Snowflake (blog)",
+          "url": "https://community.snowflake.com/s/article/Generating-a-JSON-Dataset-using-Relational-Data-in-Snowflake",
+          "reason": "not a docs page"
+        },
+        {
+          "title": "Best Practices for Managing Unstructured Data (White paper)",
+          "url": "https://resources.snowflake.com/data-engineering/best-practices-for-managing-unstructured-data",
+          "reason": "not a docs page"
+        },
+        {
+          "title": "Ready to register for an exam? Navigate here to get started.",
+          "url": "https://learn.snowflake.com/courses/course-v1:snowflake+CERT-EXAM-REG+A/about?_ga=2.79199760.509871944.1652713879-2085693456.1640009101&_gac=1.15144260.1652382818.Cj0KCQjw4PKTBhD8ARIsAHChzRIL2RnJ3dHIa_S3CCk83EsZNwx7wMETbynhrOELKWojzCozYjQkM0QaAqAaEALw_wcB",
+          "reason": "not a docs page"
+        }
+      ]
+    }
+  ]
+}

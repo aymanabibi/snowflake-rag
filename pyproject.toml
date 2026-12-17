@@ -1,0 +1,29 @@
+[project]
+name = "snowrag"
+version = "0.1.0"
+description = "Local RAG study assistant for SnowPro Advanced: Data Engineer (learning project)"
+requires-python = ">=3.11"
+dependencies = [
+  "pyyaml>=6.0",          # config.yaml + markdown front matter
+  "pydantic>=2.7",        # validates config.yaml (later: LLM JSON output)
+  "requests>=2.32",       # HTTP for the crawler and the Ollama API
+  "protego>=0.3",         # robots.txt parser that understands * wildcards
+  "beautifulsoup4>=4.12", # pick the main article out of a docs page
+  "markdownify>=0.13",    # HTML -> markdown
+  "pdfplumber>=0.11",     # PDF text + hyperlinks WITH their positions on the page
+  "tokenizers>=0.19",     # real Qwen2.5 tokenizer for token counts
+  "snowballstemmer>=2.2", # "loading" and "load" -> same stem when matching URL slugs
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["snowrag"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
