@@ -12,6 +12,7 @@ from typing import Callable
 
 from snowrag.config import PROJECT_ROOT, Config
 from snowrag.html_to_md import split_front_matter
+from snowrag.tokens import counter, load_spans
 
 TokenCounter = Callable[[str], int]
 
@@ -23,13 +24,8 @@ def fallback_counter(chars_per_token: float) -> TokenCounter:
 
 def load_token_counter(hf_repo: str, chars_per_token: float) -> tuple[TokenCounter, str]:
     """Real tokenizer from Hugging Face (one-time ~7 MB download), else the estimate."""
-    try:
-        from tokenizers import Tokenizer
-        tok = Tokenizer.from_pretrained(hf_repo)
-        return (lambda text: len(tok.encode(text, add_special_tokens=False).ids)), hf_repo
-    except Exception as exc:  # offline, repo renamed, ... -> don't block the stage
-        print(f"(tokenizer unavailable: {exc}; estimating {chars_per_token} chars/token)")
-        return fallback_counter(chars_per_token), f"estimate ({chars_per_token} chars/token)"
+    spans, name = load_spans(hf_repo, chars_per_token)
+    return counter(spans), name
 
 
 def summarize(rows: list[dict], domains: list[dict]) -> dict:

@@ -5,6 +5,7 @@ config.yaml raises an error at startup instead of silently using a default.
 """
 
 from pathlib import Path
+from typing import Literal
 
 import yaml
 from pydantic import BaseModel, ConfigDict
@@ -26,11 +27,14 @@ class PathsConfig(_Strict):
     sample_questions_json: Path
     url_map_json: Path
     manifest_jsonl: Path
+    chunks_dir: Path
+    index_dir: Path
 
 
 class OllamaConfig(_Strict):
     host: str
     num_ctx: int
+    timeout_seconds: float
     expected_max_loaded_models: int
     expected_num_parallel: int
     server_log: Path | None = None
@@ -66,6 +70,31 @@ class TokenizerConfig(_Strict):
     fallback_chars_per_token: float
 
 
+class ChunkingConfig(_Strict):
+    max_tokens: int
+    fixed_overlap_tokens: int
+    min_section_tokens: int
+    split_heading_levels: int
+
+
+class EmbeddingConfig(_Strict):
+    batch_size: int
+    document_prefix: str
+    query_prefix: str
+
+
+class RetrievalConfig(_Strict):
+    chunker: Literal["heading", "fixed"]
+    top_k: int
+
+
+class GenerationConfig(_Strict):
+    temperature: float
+    context_budget_tokens: int
+    max_answer_tokens: int
+    mcq_retries: int
+
+
 class Config(_Strict):
     paths: PathsConfig
     ollama: OllamaConfig
@@ -73,6 +102,10 @@ class Config(_Strict):
     crawl: CrawlConfig
     mapping: MappingConfig
     tokenizer: TokenizerConfig
+    chunking: ChunkingConfig
+    embedding: EmbeddingConfig
+    retrieval: RetrievalConfig
+    generation: GenerationConfig
 
 
 def load_config(path: Path = DEFAULT_CONFIG) -> Config:

@@ -11,10 +11,13 @@ paths:
   sample_questions_json: data/sample_questions.json
   url_map_json: data/url_map.json
   manifest_jsonl: data/manifest.jsonl
+  chunks_dir: data/chunks                  # every chunk as readable JSONL, one file per chunker
+  index_dir: data/index                    # LanceDB tables + BM25 token files + index_info.json
 
 ollama:
   host: http://localhost:11434
   num_ctx: 4096                            # context window sent with every chat request
+  timeout_seconds: 300                     # a cold model load measured 100 s on this machine
   expected_max_loaded_models: 2            # what `check` expects the running server to use
   expected_num_parallel: 1
   server_log: null                         # null = auto-detect (Windows: %LOCALAPPDATA%\Ollama\server.log)
@@ -61,3 +64,27 @@ mapping:
 tokenizer:
   hf_repo: Qwen/Qwen2.5-3B-Instruct        # count tokens exactly as the chat model does
   fallback_chars_per_token: 4              # only used if the tokenizer can't be downloaded
+
+# ---------- Step 2 ----------
+# Changing any chunking value renumbers chunk ids: rebuild the index, and write
+# Step 3's gold labels only after these are frozen.
+chunking:
+  max_tokens: 400                          # per chunk, in chat-model (Qwen) tokens
+  fixed_overlap_tokens: 60                 # fixed chunker: window 400, stride 340
+  min_section_tokens: 60                   # heading chunker: smaller sections merge with a neighbour
+  split_heading_levels: 3                  # heading chunker: split at H1..H3; H4+ stay inside
+
+embedding:
+  batch_size: 32                           # texts per /api/embed request
+  document_prefix: "search_document: "     # nomic-embed-text was trained with these task prefixes
+  query_prefix: "search_query: "
+
+retrieval:
+  chunker: heading                         # default index for `ask`: heading | fixed
+  top_k: 5
+
+generation:
+  temperature: 0.1                         # near-deterministic, factual
+  context_budget_tokens: 2400              # chunks packed into the prompt, in score order
+  max_answer_tokens: 512                   # num_predict
+  mcq_retries: 1                           # extra attempts when the JSON fails validation
